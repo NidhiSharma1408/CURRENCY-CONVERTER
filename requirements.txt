@@ -1,0 +1,10 @@
+certifi==2026.11.20
+charset-normalizer==3.5.3
+DateTime==6.0
+idna==3.21
+python-dateutil==4.0.0
+pytz==2026.6
+requests==2.34.2
+tzdata==2026.6
+urllib3==2.8.0
+zope.interface==8.7

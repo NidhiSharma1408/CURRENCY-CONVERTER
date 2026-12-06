@@ -8,10 +8,8 @@ from tkinter import ttk
 from tkinter import messagebox as mb
 import time
 from datetime import datetime
-from dateutil.relativedelta import relativedelta
 
-one_year_from_now = datetime.now() + relativedelta(years=1)
-date_formated = one_year_from_now.strftime("%d/%m/%Y")
+date_formated = datetime.now().strftime("%d/%m/%Y")
 
 
 def callback(input):
@@ -55,7 +53,6 @@ class Currency_convertor:
     # empty dict to store the conversion rates
     rates = {}
     symbol = {}
-
     def __init__(self, url, url2):
         data = requests.get(url).json()
         data2 = requests.get(url2).json()
